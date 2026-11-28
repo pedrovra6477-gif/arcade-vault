@@ -27,8 +27,12 @@ const courierPrime = Courier_Prime({
 });
 
 export const metadata: Metadata = {
-  title: "Arcade Vault",
-  description: "Compite por la mayor cantidad de puntos en juegos arcade en línea.",
+  title: {
+    default: "Arcade Vault · Juegos arcade en línea",
+    template: "%s · Arcade Vault",
+  },
+  description:
+    "Arcade Vault: compite por la mayor cantidad de puntos en juegos arcade en línea.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
