@@ -7,7 +7,7 @@ import { useSession } from "./session-provider";
 
 function isLibraryPath(pathname: string) {
   return (
-    pathname === "/" ||
+    pathname === "/biblioteca" ||
     pathname.startsWith("/juegos/") ||
     pathname.startsWith("/jugar/")
   );
@@ -18,6 +18,7 @@ export function Nav() {
   const { user, signOut } = useSession();
   const [open, setOpen] = useState(false);
 
+  const homeActive = pathname === "/";
   const libraryActive = isLibraryPath(pathname);
   const hallActive = pathname === "/salon";
   const authActive = pathname === "/acceso";
@@ -33,7 +34,10 @@ export function Nav() {
           </div>
         </Link>
         <div className="links">
-          <Link href="/" className={libraryActive ? "active" : ""}>
+          <Link href="/" className={homeActive ? "active" : ""}>
+            Inicio
+          </Link>
+          <Link href="/biblioteca" className={libraryActive ? "active" : ""}>
             Biblioteca
           </Link>
           <Link href="/salon" className={hallActive ? "active" : ""}>
@@ -82,6 +86,13 @@ export function Nav() {
         </div>
         <Link
           href="/"
+          className={homeActive ? "active" : ""}
+          onClick={close}
+        >
+          Inicio
+        </Link>
+        <Link
+          href="/biblioteca"
           className={libraryActive ? "active" : ""}
           onClick={close}
         >
