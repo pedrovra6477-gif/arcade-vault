@@ -1,6 +1,6 @@
 # SPEC 02 — Página de Inicio (landing) y Biblioteca en `/biblioteca`
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-11-28
 > **Objetivo:** Portar a Next.js la pantalla Inicio de `references/templates/home-about/home.jsx` como página principal `/`, mover la Biblioteca a `/biblioteca` y añadir "Inicio" al Nav, dejando fuera la pantalla "Acerca de".
