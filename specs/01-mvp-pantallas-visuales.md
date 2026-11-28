@@ -1,6 +1,6 @@
 # SPEC 01 — MVP visual: todas las pantallas de la plantilla en Next.js
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** ninguna
 > **Fecha:** 2026-11-27
 > **Objetivo:** Portar a Next.js (App Router, rutas reales) las 5 pantallas de `references/templates/` (Biblioteca, Detalle, Reproductor, Acceso, Salón de la Fama) con navegación y datos ficticios, solo en su parte visual y sin ningún juego real.
