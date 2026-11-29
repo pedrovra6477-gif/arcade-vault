@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AboutDivider } from "../components/about/about-divider";
 import { AboutHero } from "../components/about/about-hero";
+import { ContactSection } from "../components/about/contact-section";
 import { Reveal } from "../components/reveal";
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export default function AcercaPage() {
       <Reveal>
         <AboutDivider />
       </Reveal>
+      <ContactSection />
     </div>
   );
 }
