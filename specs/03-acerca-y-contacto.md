@@ -1,6 +1,6 @@
 # SPEC 03 — Página Acerca de y formulario de Contacto con envío por Resend
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 01, SPEC 02
 > **Fecha:** 2026-11-29
 > **Objetivo:** Portar a Next.js la pantalla Acerca de de `references/templates/home-about/about.jsx` como ruta `/acerca`, con un formulario de Contacto que envía un correo real al equipo mediante Resend.
