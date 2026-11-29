@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { AboutDivider } from "../components/about/about-divider";
+import { AboutHero } from "../components/about/about-hero";
+import { Reveal } from "../components/reveal";
 
 export const metadata: Metadata = {
   title: "Acerca de",
@@ -8,8 +11,11 @@ export const metadata: Metadata = {
 
 export default function AcercaPage() {
   return (
-    <main className="fade-in">
-      <h1 className="pixel neon-cyan">ACERCA DE ARCADE VAULT</h1>
-    </main>
+    <div className="about fade-in">
+      <AboutHero />
+      <Reveal>
+        <AboutDivider />
+      </Reveal>
+    </div>
   );
 }
