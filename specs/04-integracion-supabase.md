@@ -1,6 +1,6 @@
 # SPEC 04 — Integración base de Supabase en Next.js
 
-> **Estado:** Aprobado
+> **Estado:** Implementado
 > **Depende de:** SPEC 03
 > **Fecha:** 2026-12-05
 > **Objetivo:** Dejar Supabase integrado en la aplicación (SDK, clientes de navegador y servidor, proxy de sesión y comprobación de conexión) para que los siguientes specs puedan usarlo, sin cambios visibles.
